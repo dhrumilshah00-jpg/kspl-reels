@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:P;src:url(Poppins-Bold.ttf)}
+@font-face{font-family:PM;src:url(Poppins-Medium.ttf)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:P}
+.img{position:absolute;inset:0;background-size:cover;background-position:center;will-change:transform}
+#shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 48%,rgba(0,0,0,.85) 78%,rgba(0,0,0,.95) 100%)}
+#card{position:absolute;inset:0;background:#050507;display:none}
+.glow{position:absolute;width:900px;height:900px;border-radius:50%;filter:blur(140px);opacity:.55}
+#g1{background:#e3172d}#g2{background:#1f5bff}
+#cap{position:absolute;left:60px;right:60px;bottom:330px;text-align:center;color:#fff;font-size:92px;line-height:1.08;letter-spacing:-1px;text-shadow:0 6px 30px rgba(0,0,0,.7)}
+#cap .r{color:#ff3347}#cap .b{color:#4d8bff}
+#kick{position:absolute;left:0;right:0;top:640px;text-align:center;color:#9aa0aa;font-family:PM;font-size:40px;letter-spacing:12px;text-transform:uppercase}
+#big{position:absolute;left:40px;right:40px;top:720px;text-align:center;font-size:190px;line-height:1;letter-spacing:-5px;background:linear-gradient(100deg,#fff 0%,#fff 45%,#ff3347 75%,#4d8bff 100%);-webkit-background-clip:text;color:transparent}
+#sub{position:absolute;left:60px;right:60px;top:1150px;text-align:center;color:#fff;font-size:70px;line-height:1.1}
+#tag{position:absolute;top:110px;left:0;right:0;text-align:center}
+#tag span{display:inline-block;padding:14px 34px;border-radius:60px;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);color:#fff;font-family:PM;font-size:34px;letter-spacing:3px;backdrop-filter:blur(10px)}
+#chips{position:absolute;left:0;right:0;top:560px;text-align:center}
+.chip{display:inline-block;margin:18px;padding:26px 54px;border-radius:80px;background:rgba(10,10,14,.75);border:3px solid #4d8bff;color:#fff;font-size:76px;opacity:0}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+#end{position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,#1a0508 0%,#050507 55%);display:none;color:#fff;text-align:center}
+#end img{position:absolute;left:90px;width:900px;top:430px}
+.ph{display:inline-block;margin:12px 14px;padding:22px 40px;border-radius:70px;background:#e3172d;color:#fff;font-size:64px;letter-spacing:1px}
+#bar{position:absolute;left:0;bottom:0;height:10px;background:linear-gradient(90deg,#e3172d,#4d8bff)}
+</style></head><body><div id="st">
+<div class="img" id="im"></div><div id="shade"></div>
+<div id="card"><div class="glow" id="g1"></div><div class="glow" id="g2"></div><div id="kick"></div><div id="big"></div><div id="sub"></div></div>
+<div id="chips"><span class="chip" id="c0">Game</span><span class="chip" id="c1">Discord</span><span class="chip" id="c2">Chrome</span></div>
+<div id="tag"><span>ASUS TUF GAMING T500</span></div>
+<div id="cap"></div>
+<div id="end"><img src="logo.png"><div style="position:absolute;top:760px;left:0;right:0">
+<div style="font-size:54px;color:#cfd3da;font-family:PM;margin-bottom:26px">Authorised ASUS dealer · Since 1998</div>
+<div class="ph">97668 49368</div><br><div class="ph" style="background:#1f5bff">88550 09368</div>
+<div style="margin-top:60px;font-size:56px;line-height:1.3">Karan Solutions<br><span style="font-family:PM;color:#cfd3da;font-size:46px">Tilak Road, Sadashiv Peth, Pune</span></div>
+<div style="margin-top:46px;font-family:PM;font-size:40px;color:#ff5a6a">Special pricing · call for model-wise quotation</div>
+</div></div>
+<div id="ai" style="position:absolute;left:40px;bottom:40px;color:rgba(255,255,255,.55);font-family:PM;font-size:24px">AI-generated visuals</div><div id="flash"></div><div id="bar"></div>
+</div>
+<script src="segs.js"></script>
+<script>
+// S: [t0,t1,kind,img,pos,zoomFrom,zoomTo,caption,kick,big,sub,tagVisible]
+const S=window.SEGS;
+const imgs={};
+const $=id=>document.getElementById(id);
+function ease(x){return 1-Math.pow(1-Math.min(Math.max(x,0),1),3)}
+function render(t){
+  let s=S.find(x=>t>=x[0]&&t<x[1])||S[S.length-1];
+  const [t0,t1,kind,img,pos,z0,z1,cap,kick,big,sub,tag]=s;
+  const p=(t-t0)/(t1-t0), dt=t-t0;
+  const end=kind==='end', card=kind==='card';
+  $('end').style.display=end?'block':'none';
+  $('card').style.display=card?'block':'none';
+  $('im').style.display=(!end&&!card)?'block':'none';
+  $('shade').style.display=(!end&&!card)?'block':'none';
+  if(img){$('im').style.backgroundImage=`url(${img})`;$('im').style.backgroundPosition=pos||'center';
+    const punch=1+0.06*(1-ease(dt/0.3));const z=(z0+(z1-z0)*p)*punch;$('im').style.transform=`scale(${z})`;}
+  if(card){$('g1').style.left=(-300+260*Math.sin(t*0.9))+'px';$('g1').style.top=(200+120*Math.cos(t*0.7))+'px';
+    $('g2').style.left=(500+200*Math.cos(t*0.8))+'px';$('g2').style.top=(900+150*Math.sin(t*0.6))+'px';
+    $('kick').textContent=kick||'';$('big').innerHTML=big||'';$('sub').innerHTML=sub||'';
+    const e=ease(dt/0.35);$('big').style.transform=`translateY(${(1-e)*80}px) scale(${0.9+0.1*e})`;$('big').style.opacity=e;
+    $('kick').style.opacity=ease((dt-0.08)/0.3);const e2=ease((dt-0.18)/0.3);$('sub').style.opacity=e2;$('sub').style.transform=`translateY(${(1-e2)*40}px)`;}
+  // caption pop
+  const c=$('cap');c.innerHTML=cap||'';c.style.display=end?'none':'block';
+  const ce=ease(dt/0.18);c.style.transform=`scale(${0.82+0.18*ce})`;c.style.opacity=Math.min(1,dt/0.08);
+  c.style.bottom=card?'250px':'330px';
+  $('im').style.filter=(s===S[0])?'brightness(.45)':'none';
+  if(s===S[0]){c.style.opacity=1;c.style.transform='none';c.style.bottom='560px';}
+  // chips
+  const CH=window.CHIPS||[];['c0','c1','c2'].forEach((id,i)=>{const ct=CH[i];const on=(kind==='chips'&&t>=ct);const e=on?ease((t-ct)/0.2):0;
+    $(id).style.opacity=e;$(id).style.transform=`translateY(${(1-e)*50}px) scale(${0.8+0.2*e})`;});
+  $('ai').style.display=(!end&&!card)?'block':'none';
+  $('tag').style.display=(tag&&!end)?'block':'none';
+  // flash at cut
+  $('flash').style.opacity=dt<0.1&&t0>0?0.35*(1-dt/0.1):0;
+  $('bar').style.width=(Math.min(t/window.TOTAL,1)*1080)+'px';
+}
+window.render=render;
+window.ready=Promise.all([document.fonts.load('100px P'),document.fonts.load('40px PM'),
+ ...[...new Set(S.map(s=>s[3]).filter(Boolean))].map(u=>new Promise(r=>{const i=new Image();i.onload=r;i.onerror=r;i.src=u})),
+ new Promise(r=>{const l=document.querySelector('#end img');if(l.complete)r();else l.onload=r})]);
+</script></body></html>
