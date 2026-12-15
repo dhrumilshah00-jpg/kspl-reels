@@ -1,0 +1,10 @@
+[
+{"id":"s1","bg":"photo","photo":"/home/claude/work/p4.jpg","pos":"50% 60%","kick":"College laptop guide","head":"BBA aur BCA: *same laptop* le rahe ho?"},
+{"id":"s2","bg":"red","kick":"Before you buy","head":"Same budget. Alag course. *Alag laptop.*","body":"Har course ka software alag hai, toh 'best laptop' bhi alag. Swipe and find your course."},
+{"id":"s3","bg":"photo","photo":"/home/claude/work/p3.jpg","pos":"50% 50%","kick":"B.Com / BBA","head":"Numbers all day? *Numeric keypad* first.","body":"Excel and Tally mean typing figures for hours. A keyboard with a number pad saves real time. 8GB RAM works; 16GB lasts longer."},
+{"id":"s4","bg":"photo","photo":"/home/claude/work/p2.jpg","pos":"50% 50%","kick":"BCA / BSc Computer Science","head":"Coding? *16GB RAM* first.","body":"Google's own Android Studio page lists 16GB as the minimum for Studio plus the emulator. Check one RAM slot is free for later."},
+{"id":"s5","bg":"photo","photo":"/home/claude/work/p1.jpg","pos":"40% 50%","kick":"Design / Mass Media","head":"Editing? *The screen* comes first.","body":"Look for '100% sRGB' on the spec sheet, not just 'Full HD'. Then a 1TB SSD: video projects fill 512GB fast."},
+{"id":"s6","bg":"photo","photo":"/home/claude/work/p5.jpg","pos":"50% 50%","kick":"BA / Law / Arts","head":"Reading all day? *Light and lasting.*","body":"Word, PDFs and research tabs run fine on 8GB. Spend on low weight and a battery that lasts the full college day."},
+{"id":"s7","bg":"white","kick":"Screenshot this","head":"Your course, your *one spec*","fs":110,"rows":[["B.Com / BBA","Numeric keypad"],["BCA / BSc CS","16GB RAM + a free slot"],["Design / Media","100% sRGB screen, 1TB SSD"],["BA / Law","Light + all-day battery"],["Every course","SSD, never a hard disk"]]},
+{"id":"s8","bg":"blue","kick":"Karan Solutions, since 1998","head":"Confused? Bring your *software list.*","body":"Tilak Road, Pune. Open daily from 11 am. We'll tell you which spec to pay for, and which to skip."}
+]
