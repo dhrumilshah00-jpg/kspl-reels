@@ -1,0 +1,10 @@
+[
+{"id":"s1","bg":"photo","photo":"/home/claude/work16/img/f4.jpg","pos":"50% 0%","kick":"Laptop lene se pehle","head":"Papa poochenge *'kitna GB?'* Ye dikhao"},
+{"id":"s2","bg":"red","kick":"Before you buy","head":"Same price. Same i5. *Phir bhi alag.*","body":"Do laptops ka asli farak 4 sawaalon mein chhupa hai. Ghar pe sab yahi poochte hain. Swipe for the right check."},
+{"id":"s3","bg":"photo","photo":"/home/claude/work16/img/f5.jpg","pos":"50% 0%","kick":"Sawaal 1: Kitna GB?","head":"Laptop mein *do alag* GB hote hain","body":"RAM (8 or 16GB) = kitne apps ek saath chalenge. SSD (512GB or 1TB) = kitna data rakh sakte ho. Dono alag poochho."},
+{"id":"s4","bg":"photo","photo":"/home/claude/work16/img/f3.jpg","pos":"50% 0%","kick":"Sawaal 2: i5 hai na?","head":"i5 ke *baad ka number* dekho","body":"Core i5-1235U mein '12' matlab 12th generation. Naye models pe 'Core 5' ya 'Core Ultra 5' likha hota hai. Same i5, alag saal."},
+{"id":"s5","bg":"photo","photo":"/home/claude/work16/img/f1.jpg","pos":"50% 0%","kick":"Sawaal 3: Hard disk bada hai?","head":"Pehle *SSD,* phir space","body":"Windows aur apps SSD pe kai guna tez khulte hain. Spec sheet pe sirf 'HDD' likha ho, toh wahin ruk jao."},
+{"id":"s6","bg":"photo","photo":"/home/claude/work16/img/f2.jpg","pos":"50% 0%","kick":"Sawaal 4: Screen badi hai?","head":"Size nahi, *resolution* padho","body":"15.6 inch pe 1366x768 (HD) dhundhla dikhta hai. 1920x1080 (Full HD) lo, chahe screen 14 inch ki ho."},
+{"id":"s7","bg":"white","kick":"Screenshot this","head":"Ghar ka sawaal, *asli check*","fs":110,"rows":[["Kitna GB?","16GB RAM + 512GB SSD"],["i5 hai na?","Generation number: 12th or newer"],["Hard disk bada?","SSD, never only HDD"],["Screen badi?","1920x1080 Full HD"],["Brand kaunsa?","Service Pune mein kahan milegi?"]]},
+{"id":"s8","bg":"blue","kick":"Karan Solutions, since 1998","head":"Confused? Spec sheet *leke aao.*","body":"Tilak Road, Pune. Open daily from 11 am. Hum line by line samjha denge: kya zaroori hai, kya skip karo."}
+]

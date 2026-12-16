@@ -1,0 +1,10 @@
+[
+{"id":"l1","bg":"photo","photo":"/home/claude/work16/img/f4.jpg","pos":"50% 0%","kick":"Before you sign the purchase order","head":"Four laptop questions, and the *real check*"},
+{"id":"l2","bg":"red","kick":"Same price, same i5","head":"Two laptops can still be *very different*","body":"The difference hides in four questions every buyer asks. Here is what to check on the spec sheet for each one."},
+{"id":"l3","bg":"photo","photo":"/home/claude/work16/img/f5.jpg","pos":"50% 0%","kick":"1. How many GB?","head":"There are *two different* GB numbers","body":"RAM (8 or 16GB) decides how many apps run at once. SSD (512GB or 1TB) decides how much data the laptop holds. Ask for both."},
+{"id":"l4","bg":"photo","photo":"/home/claude/work16/img/f3.jpg","pos":"50% 0%","kick":"2. Is it an i5?","head":"Read the number *after* the i5","body":"In Core i5-1235U, '12' means 12th generation. Newer models say 'Core 5' or 'Core Ultra 5'. Same i5 label, different years."},
+{"id":"l5","bg":"photo","photo":"/home/claude/work16/img/f1.jpg","pos":"50% 0%","kick":"3. Is the hard disk big?","head":"SSD first, *capacity* second","body":"Windows and business apps open many times faster from an SSD. If the spec sheet lists only an HDD, stop there."},
+{"id":"l6","bg":"photo","photo":"/home/claude/work16/img/f2.jpg","pos":"50% 0%","kick":"4. Is the screen big?","head":"Read the *resolution,* not the size","body":"A 15.6-inch 1366x768 (HD) panel looks soft all day. Ask for 1920x1080 (Full HD), even on a 14-inch laptop."},
+{"id":"l7","bg":"white","kick":"Save this for your next order","head":"The question, and *the check*","fs":110,"rows":[["How many GB?","16GB RAM + 512GB SSD"],["Is it an i5?","Generation: 12th or newer"],["Big hard disk?","SSD, never only HDD"],["Big screen?","1920x1080 Full HD"],["Which brand?","Where is service in Pune?"]]},
+{"id":"l8","bg":"blue","kick":"Karan Solutions, since 1998","head":"Send us the *spec sheet*","body":"Tilak Road, Pune. Open daily from 11 am. We will go through it line by line before you place the order."}
+]
