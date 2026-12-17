@@ -1,0 +1,10 @@
+[
+{"id":"s1","bg":"photo","photo":"img/cover.jpg","pos":"50% 40%","kick":"5 warning signs","head":"Laptop kuch bol raha hai. *Sun rahe ho?*"},
+{"id":"s2","bg":"photo","photo":"img/hdd.jpg","pos":"50% 50%","kick":"Sign 1: tik-tik awaaz","head":"Clicking sound? *Aaj hi backup lo.*","body":"Hard disk ki tik-tik ya ghis-ghis aksar wear ka signal hoti hai. Disk ruk jaaye, usse pehle photos aur files copy kar lo."},
+{"id":"s3","bg":"photo","photo":"img/fan.jpg","pos":"50% 50%","kick":"Sign 2: fan hamesha full","head":"Halke kaam pe bhi *fan ka shor?*","body":"Pehle Task Manager dekho: koi app CPU kha rahi hai? Nahi? Toh fan mein dhool jami hai. Cleaning se shor aur garmi dono kam."},
+{"id":"s4","bg":"photo","photo":"img/black.jpg","pos":"50% 50%","kick":"Sign 3: beep + kaali screen","head":"On kiya, *beep beep,* screen kaali","body":"Ye beep code hai: laptop bata raha hai kaunsa part start-up check mein fail hua. Aksar RAM. Beeps gin lo, aadha diagnosis ho gaya."},
+{"id":"s5","bg":"photo","photo":"img/hinge.jpg","pos":"50% 60%","kick":"Sign 4: lid hilao, flicker","head":"Screen *sirf ek angle* pe chalti hai?","body":"Lid hilane pe flicker ya black hona aksar hinge ke andar display cable ka ghisna hai. Cable ka kaam screen badalne se chhota hai."},
+{"id":"s6","bg":"photo","photo":"img/bed.jpg","pos":"50% 50%","kick":"Sign 5: garam hote hi band","head":"Achanak band? *Laptop khud ko bacha raha hai*","body":"Zyada garmi pe laptop safety ke liye khud band hota hai. Bistar pe vents dab jaate hain. Hard surface pe rakho, fan saaf karao."},
+{"id":"s7","bg":"white","kick":"Screenshot this","head":"Sign dekho, *ye karo*","fs":110,"rows":[["Tik-tik awaaz","Aaj backup, phir disk check"],["Fan hamesha tez","Task Manager, phir cleaning"],["Beep + kaali screen","Beeps gino, RAM check"],["Lid pe flicker","Display cable check"],["Garam hote hi band","Hard surface, vents saaf"]]},
+{"id":"s8","bg":"blue","kick":"Karan Solutions, since 1998","head":"Sign dikha? *Laptop leke aao.*","body":"Tilak Road, Pune. Mon-Sat 11 am, Sun 11:30 am se. Pehle diagnosis: hum batayenge problem kya hai aur kya karna zaroori hai."}
+]

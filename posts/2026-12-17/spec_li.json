@@ -1,0 +1,10 @@
+[
+{"id":"l1","bg":"photo","photo":"img/cover.jpg","pos":"50% 40%","kick":"Office IT","head":"Your team's laptops are *sending warnings*"},
+{"id":"l2","bg":"photo","photo":"img/hdd.jpg","pos":"50% 50%","kick":"Warning 1: clicking","head":"A clicking laptop? *Back up today.*","body":"Clicking or grinding from a hard disk often signals mechanical wear. Copy the files off before the drive stops."},
+{"id":"l3","bg":"photo","photo":"img/fan.jpg","pos":"50% 50%","kick":"Warning 2: loud fan","head":"Fan roaring on *light work?*","body":"Check Task Manager for an app eating CPU. If none, dust in the vents and fan is the usual cause. A cleaning cuts heat and noise."},
+{"id":"l4","bg":"photo","photo":"img/black.jpg","pos":"50% 50%","kick":"Warning 3: beeps","head":"Beeps and *a black screen*","body":"That is a beep code: the laptop reporting which part failed its start-up check, often memory. Count the beeps before calling IT."},
+{"id":"l5","bg":"photo","photo":"img/hinge.jpg","pos":"50% 60%","kick":"Warning 4: flicker","head":"Screen works at *one angle only?*","body":"Flicker when the lid moves usually points to the display cable inside the hinge. A cable is a smaller job than a screen."},
+{"id":"l6","bg":"photo","photo":"img/bed.jpg","pos":"50% 50%","kick":"Warning 5: heat","head":"Shuts down *when it gets hot?*","body":"Laptops switch off to protect themselves from heat. Soft surfaces block the vents and dust does the rest. Keep them on a hard desk."},
+{"id":"l7","bg":"white","kick":"Screenshot this","head":"The sign, *the next step*","fs":110,"rows":[["Clicking sound","Back up today, then test the disk"],["Fan always loud","Task Manager, then cleaning"],["Beeps, black screen","Count beeps, check memory"],["Flicker on lid move","Check the display cable"],["Shuts down when hot","Hard surface, clean vents"]]},
+{"id":"l8","bg":"blue","kick":"Karan Solutions, since 1998","head":"Spot a sign? *Bring it in.*","body":"Tilak Road, Pune. Mon-Sat from 11 am, Sun from 11:30 am. We diagnose first and tell you what actually needs fixing."}
+]
